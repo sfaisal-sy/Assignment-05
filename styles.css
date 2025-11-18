@@ -1,0 +1,309 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: antiquewhite;
+}
+header{
+    display: grid;
+    grid-template-columns: 1fr
+}
+nav{
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+header > nav > img {
+    width: 180px;
+}
+header > nav > ul {
+    display: flex;
+    gap: 4rem;
+    list-style-type: none;
+    
+}
+header>nav>ul>li>a{
+    color: antiquewhite;
+    text-decoration: none;
+    font-size: 1.5em;
+}
+
+.franchise{
+    background-color: black;
+    color: antiquewhite;
+    width: 15em;
+    height: 4em;
+    border-radius: 20em;
+    font-size: 1.1em;
+}
+
+.order{
+    background-color: red;
+    width: 15em;
+    height: 4em;
+    border-radius: 20em;
+    border: none;
+    margin-left: 1em;
+    font-size: 1.1em;
+}
+
+/* NAVERBAR SECTION ENDS HERE */
+
+/* BANNER SECTION STARTS HERE */
+
+main{
+    height: 100%;
+}
+
+.banner>img{
+    width: 100%;    
+}
+
+
+.container{
+    /* background-color: slategray; */
+    width: 100%;
+    text-align: center;
+    /* height: 260px; */
+}
+.main_heading > h2 {
+    /* background-color: aquamarine; */
+    height: 180px;
+    padding: 60px 0px;
+
+    font-family: 'Apercu';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 50px;
+  text-align: center;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+.logo_text {
+  font-family: 'futurak';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 52px;
+  line-height: 62px;
+  color: #FFFFFF;  
+}
+
+
+/* /////////////////////////////// */
+
+.main_brands {
+    width: 100%;
+    height: 280px;
+    /* background-color: slategray; */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    padding: 40px
+}
+
+figure>a>img{
+    /* width: 250px;
+    height: 150px; */
+
+  width: 100%;
+  object-fit: contain;
+  height: 70%;
+  background-color: #ffff;
+  padding: 0px 19px;
+  border-radius: 3px;
+}
+
+figure>button{
+    background-color: black ;
+    display: block;
+  width: 174px;
+  height: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50px;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 50px;
+  color: #FFFFFF;
+  margin: auto;
+  margin-top: auto;
+  margin-top: 24px;
+}
+
+/* Franchises Section */
+
+.restaurant-franchises {
+    border: 2px solid red;
+    display: grid;
+    margin-top: 40px;
+}
+
+.fr-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+    padding: 30px;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    /* justify-content: center; */
+    text-align: left;
+    margin-left: 10em;
+}
+
+.text>small {
+    font-family: 'apercu';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.48em;
+  text-transform: uppercase;
+  color: #ED1C24;
+  margin-bottom: 8px;
+  display: block;
+}
+.text>h3 {
+    font-style: normal;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 38px;
+  color: #FFFFFF;
+  margin-bottom: 24px;
+}
+.text>p{
+    font-family: 'Apercu';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 19px;
+  letter-spacing: 0.03em;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 10px;
+}
+.text>button{
+  font-family: 'Apercu';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 19px;
+  letter-spacing: 0.03em;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 10px;
+  width: 40%;
+  height: 40px;
+  background-color: black;
+}
+
+.res-image>figure> img {
+
+    width: 100%;
+}
+
+
+
+.express-franchises{
+    /* background-color: slategray; */
+    height: 800px;
+    width: 100%;
+    
+    
+}
+
+.exp-container {
+    
+}
+
+.exp-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 30px;
+
+}
+
+.exp-location {
+    width: 100%;
+    line-height: 1.5em;
+}
+
+.exp-location>figure>img {
+
+    width: 80%;
+    height: 200px;
+
+}
+
+.exp-location>figure>figcaption{
+    color: red;
+}
+
+.exp-location>button{
+    width: 80%;
+    height: 40px;
+    border-radius: 20px;
+    background-color: black;
+    color: antiquewhite;
+    font-size: 1em;
+}
+
+.exp-details {
+    padding: 30px;
+    border-radius: 10px 100px;
+    margin: 10px auto;
+    max-width: 80%;
+    min-width: 60%;
+    background-color: rgb(11, 12, 12);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1em;
+    text-align: center;
+}
+
+
+
+
+.fr-village {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.fr-village>.headding {
+    
+    font-size: larger;
+    background-color: #1a1111;
+    padding: 50px;
+}
+
+.fr-village>.fr-card>.card>figure>img{
+    width: 120%;
+    display: flex;
+    
+}
+
+.fr-card {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: red;
+
+}
+
+.address {
+    text-align: left;
+    padding: 20px;
+    text-align: center;
+    
+    
+}
